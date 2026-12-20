@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: How to connect your AI tool
+    url: https://browserqa.io/qa-browser/ai-tools
+    about: Setup steps for Claude Code, Cursor, VS Code, Kiro and Codex
+  - name: "Security: what the AI can and cannot do"
+    url: https://browserqa.io/qa-browser/security
+    about: Approvals, hidden secrets and the local-only connection

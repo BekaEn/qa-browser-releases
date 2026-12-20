@@ -1,0 +1,17 @@
+name: Bug report
+description: Something in QA Browser does not work
+labels: [bug]
+body:
+  - type: textarea
+    attributes: { label: What happened, description: What you did, what you expected, what you saw. }
+    validations: { required: true }
+  - type: input
+    attributes: { label: QA Browser version, description: "Menu: QA Browser > About", placeholder: "0.34.1" }
+    validations: { required: true }
+  - type: dropdown
+    attributes: { label: Computer, options: ["Mac, Apple chip", "Mac, Intel", "Windows"] }
+    validations: { required: true }
+  - type: input
+    attributes: { label: AI tool (if the bug is about AI testing), placeholder: "Claude Code, Cursor, Kiro..." }
+  - type: markdown
+    attributes: { value: "Please remove passwords, tokens and private addresses from logs and pictures before you post." }

@@ -1,0 +1,9 @@
+name: Idea
+description: Something QA Browser should do
+labels: [idea]
+body:
+  - type: textarea
+    attributes: { label: What do you want to do, description: Tell us the testing job, not only the feature. }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: How do you do it today }
