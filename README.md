@@ -36,8 +36,8 @@ You can [read the script](install.sh) first: it is short.
 **Mac**, with Homebrew:
 
 ```bash
-brew tap bekaen/tap
-brew trust bekaen/tap
+brew tap bekaen/qa-browser https://github.com/BekaEn/qa-browser-releases
+brew trust bekaen/qa-browser
 brew install --cask qa-browser
 ```
 
@@ -121,5 +121,5 @@ then **Releases** to hear about new versions.
 ## About this repository
 
 QA Browser is free. Its source code is not public. This repository holds the installers, the
-install script and the issues. What changed in each version is on the
+install script, the Homebrew cask and the issues. What changed in each version is on the
 [releases page](https://github.com/BekaEn/qa-browser-releases/releases).
