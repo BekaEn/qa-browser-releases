@@ -33,6 +33,12 @@ curl -fsSL https://raw.githubusercontent.com/BekaEn/qa-browser-releases/main/ins
 It picks the right build for your chip, checks Apple's signature and puts the app in Applications.
 You can [read the script](install.sh) first: it is short.
 
+**Mac**, with Homebrew:
+
+```bash
+brew install --cask bekaen/tap/qa-browser
+```
+
 **Windows**, from PowerShell:
 
 ```powershell
